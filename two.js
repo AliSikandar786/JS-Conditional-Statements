@@ -1,0 +1,9 @@
+a=10
+b=20.5
+c="30"
+d="Rahul"
+e=loc;
+console.log(a+b)
+console.log(a+c)
+console.log(a+d)
+console.log(a+e)
